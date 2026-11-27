@@ -201,6 +201,6 @@ Sensors and Actuators A). The measured spectrum was recorded at Hahn-Schickard a
 with the permission of Ananya Srivastava; the MIT licence covers the code only.
 The Bayesian workflow (least squares → priors → sampling → diagnostics) is modelled on the PyMC
 example *"ODE Lotka-Volterra With Bayesian Inference in Multiple Ways"* (PyMC examples, MIT licence).
-The code was developed with AI assistance (Claude, Anthropic); all results were run and checked by the author.
+
 
 **Author:** Shahariar Ryehan · https://sryehan.com
